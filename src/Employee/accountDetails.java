@@ -594,7 +594,7 @@ public class accountDetails extends javax.swing.JFrame {
         if (returnValue == JFileChooser.APPROVE_OPTION) {
             try {
                 selectedFile = fileChooser.getSelectedFile();
-                destination = "src/userimages/" + selectedFile.getName();
+                destination = "src/images/" + selectedFile.getName();
                 path = selectedFile.getAbsolutePath();
 
                 if (FileExistenceChecker(path) == 1) {
